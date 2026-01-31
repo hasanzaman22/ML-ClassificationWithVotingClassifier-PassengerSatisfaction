@@ -1,0 +1,150 @@
+{
+    "report": {
+        "shape": {
+            "row": 103904,
+            "cols": 25
+        },
+        "columns": [
+            "Unnamed: 0",
+            "id",
+            "Gender",
+            "Customer Type",
+            "Age",
+            "Type of Travel",
+            "Class",
+            "Flight Distance",
+            "Inflight wifi service",
+            "Departure/Arrival time convenient",
+            "Ease of Online booking",
+            "Gate location",
+            "Food and drink",
+            "Online boarding",
+            "Seat comfort",
+            "Inflight entertainment",
+            "On-board service",
+            "Leg room service",
+            "Baggage handling",
+            "Checkin service",
+            "Inflight service",
+            "Cleanliness",
+            "Departure Delay in Minutes",
+            "Arrival Delay in Minutes",
+            "satisfaction"
+        ],
+        "dtypes": {
+            "Unnamed: 0": "int64",
+            "id": "int64",
+            "Gender": "str",
+            "Customer Type": "str",
+            "Age": "int64",
+            "Type of Travel": "str",
+            "Class": "str",
+            "Flight Distance": "int64",
+            "Inflight wifi service": "int64",
+            "Departure/Arrival time convenient": "int64",
+            "Ease of Online booking": "int64",
+            "Gate location": "int64",
+            "Food and drink": "int64",
+            "Online boarding": "int64",
+            "Seat comfort": "int64",
+            "Inflight entertainment": "int64",
+            "On-board service": "int64",
+            "Leg room service": "int64",
+            "Baggage handling": "int64",
+            "Checkin service": "int64",
+            "Inflight service": "int64",
+            "Cleanliness": "int64",
+            "Departure Delay in Minutes": "int64",
+            "Arrival Delay in Minutes": "float64",
+            "satisfaction": "str"
+        },
+        "missing_values": {
+            "Unnamed: 0": 0,
+            "id": 0,
+            "Gender": 0,
+            "Customer Type": 0,
+            "Age": 0,
+            "Type of Travel": 0,
+            "Class": 0,
+            "Flight Distance": 0,
+            "Inflight wifi service": 0,
+            "Departure/Arrival time convenient": 0,
+            "Ease of Online booking": 0,
+            "Gate location": 0,
+            "Food and drink": 0,
+            "Online boarding": 0,
+            "Seat comfort": 0,
+            "Inflight entertainment": 0,
+            "On-board service": 0,
+            "Leg room service": 0,
+            "Baggage handling": 0,
+            "Checkin service": 0,
+            "Inflight service": 0,
+            "Cleanliness": 0,
+            "Departure Delay in Minutes": 0,
+            "Arrival Delay in Minutes": 310,
+            "satisfaction": 0
+        },
+        "target_info": {
+            "name": "satisfaction"
+        }
+    },
+    "train_results": {
+        "Classification Report": {
+            "neutral or dissatisfied": {
+                "precision": 0.9618978102189781,
+                "recall": 0.9778866132383497,
+                "f1-score": 0.9698263173388284,
+                "support": 47166.0
+            },
+            "satisfied": {
+                "precision": 0.9703465726551617,
+                "recall": 0.9491893094529577,
+                "f1-score": 0.9596513426121187,
+                "support": 35957.0
+            },
+            "accuracy": 0.965472853482189,
+            "macro avg": {
+                "precision": 0.9661221914370699,
+                "recall": 0.9635379613456536,
+                "f1-score": 0.9647388299754736,
+                "support": 83123.0
+            },
+            "weighted avg": {
+                "precision": 0.9655525405693968,
+                "recall": 0.965472853482189,
+                "f1-score": 0.965424869288971,
+                "support": 83123.0
+            }
+        }
+    },
+    "test_results": {
+        "Classification Report": {
+            "neutral or dissatisfied": {
+                "precision": 0.9490387037192511,
+                "recall": 0.965081533339025,
+                "f1-score": 0.9569928885878768,
+                "support": 11713.0
+            },
+            "satisfied": {
+                "precision": 0.9538895152198421,
+                "recall": 0.9330613145125717,
+                "f1-score": 0.9433604638198239,
+                "support": 9068.0
+            },
+            "accuracy": 0.9511091862759251,
+            "macro avg": {
+                "precision": 0.9514641094695466,
+                "recall": 0.9490714239257984,
+                "f1-score": 0.9501766762038504,
+                "support": 20781.0
+            },
+            "weighted avg": {
+                "precision": 0.9511554044885769,
+                "recall": 0.9511091862759251,
+                "f1-score": 0.9510442418530372,
+                "support": 20781.0
+            }
+        }
+    }
+}
